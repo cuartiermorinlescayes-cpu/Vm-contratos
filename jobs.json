@@ -1,10 +1,30 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
+    {
+      "id": "YPF-122464",
+      "titulo": "Supervisor Well Test Y Desarenado",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "30 nov 2026",
+      "descripcion": "Vacante oficial de YPF para Supervisor Well Test Y Desarenado en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-WELL-TEST-Y-DESARENADO-NEUQ-8300/1454421200/"
+    },
+    {
+      "id": "YPF-122294",
+      "titulo": "Ingeniero Mantenimiento",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "30 nov 2026",
+      "descripcion": "Vacante oficial de YPF para Ingeniero Mantenimiento en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-MANTENIMIENTO-NEUQ-8318/1454296100/"
+    },
     {
       "id": "YPF-121619",
       "titulo": "Supervisor De Arena",
@@ -74,6 +94,26 @@
       "publicado": "20 nov 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Terminacion Y Wo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-TERMINACION-Y-WO-NEUQ-8300/1452569500/"
+    },
+    {
+      "id": "YPF-122359",
+      "titulo": "Gestor Pulling Real Time",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "19 nov 2026",
+      "descripcion": "Vacante oficial de YPF para Gestor Pulling Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-PULLING-REAL-TIME-NEUQ-8300/1452198900/"
+    },
+    {
+      "id": "YPF-122357",
+      "titulo": "Gestor Wt Des Real Time",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "17 nov 2026",
+      "descripcion": "Vacante oficial de YPF para Gestor Wt Des Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-WT-DES-REAL-TIME-NEUQ-8300/1451292200/"
     },
     {
       "id": "YPF-122085",
