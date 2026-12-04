@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:58:09+00:00",
+  "updated": "2026-12-04T20:53:47+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -71,6 +71,30 @@
       "publicado": "2026-11-17",
       "descripcion": "La Gerencia de Distribución solicita la adquisición de reconectadores automáticos de 15kv y 33kv, destinados a las cuatro regionales.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/11/17/licitacion-publica-n-41-2026-adquisicion-de-reconectadores-automaticos-de-15kv-y-33kv-area-obras-y-mantenimiento/"
+    },
+    {
+      "id": "EPEN-44-2026",
+      "organismo": "EPEN",
+      "titulo": "LICITACIÓN PÚBLICA N.º 44/2026- «CONTRATACIÓN SERVICIO DE PODA PARA LAS 4 UNIDADES DE SERVICIOS REGIONALES- AÑO 2027»",
+      "rubro": "Otros",
+      "zona": "Neuquén",
+      "estado": "Abierta",
+      "apertura": "2026-12-22T13:00:00-03:00",
+      "publicado": "2026-12-04",
+      "descripcion": "La Gerencia de Distribución solicita la contratación del servicio de poda para las cuatro (4) Unidades de Servicios Regionales, correspondiente al año 2027.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/04/licitacion-publica-n-o-44-2026-contratacion-servicio-de-poda-para-las-4-unidades-de-servicios-regionales-ano-2027/"
+    },
+    {
+      "id": "EPEN-42-2026",
+      "organismo": "EPEN",
+      "titulo": "LICITACIÓN PÚBLICA N° 42/2026 ADQUISICIÓN DE 2 TABLEROS DE CELDAS MONTADAS EN SHELTER – PROYECTO E.T. CENTENARIO",
+      "rubro": "Obras",
+      "zona": "Neuquén",
+      "estado": "Abierta",
+      "apertura": "2026-12-29T10:00:00-03:00",
+      "publicado": "2026-12-04",
+      "descripcion": "La Gerencia de Transporte solicita la adquisición de dos (2) tableros de celdas montadas en Shelter, en el marco de la ejecución de la obra: “ET. CENTENARIO OESTE 132/33/13,2 Kv – LAT 132 Kv ET CENTENARIO OESTE – ET CENTENARIO”.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/04/licitacion-publica-n-42-2026-adquisicion-de-2-tableros-de-celdas-montadas-en-shelter-proyecto-e-t-centenario/"
     },
     {
       "id": "EPEN-objetivos-2026-procedimiento-presentacion-de-ofertas-cpr-lpr-y-lpu-19-",

@@ -16,16 +16,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-INTEGRIDAD-POZOS-NEUQ-8300/1455492300/"
     },
     {
-      "id": "YPF-122510",
-      "titulo": "Ingeniero Ejecucion Terminacion Y Wo",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "3 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Ejecucion Terminacion Y Wo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-EJECUCION-TERMINACION-Y-WO-NEUQ-8300/1455663900/"
-    },
-    {
       "id": "YPF-122593",
       "titulo": "Ingeniero Planificacion Estimacion Y Control",
       "empresa": "YPF",
@@ -136,16 +126,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-ESTIMULACION-NEUQ-8300/1449919000/"
     },
     {
-      "id": "YPF-121872",
-      "titulo": "Programador Pywo",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "11 nov 2026",
-      "descripcion": "Vacante oficial de YPF para Programador Pywo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-PyWO-NEUQ-8305/1449794300/"
-    },
-    {
       "id": "YPF-121992",
       "titulo": "Gestor Ejecucion De Proyectos",
       "empresa": "YPF",
@@ -154,6 +134,16 @@
       "publicado": "11 nov 2026",
       "descripcion": "Vacante oficial de YPF para Gestor Ejecucion De Proyectos en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-EJECUCION-DE-PROYECTOS-NEUQ-8300/1449895900/"
+    },
+    {
+      "id": "YPF-121872",
+      "titulo": "Programador Pywo",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "11 nov 2026",
+      "descripcion": "Vacante oficial de YPF para Programador Pywo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-PyWO-NEUQ-8305/1449794300/"
     }
   ]
 }
