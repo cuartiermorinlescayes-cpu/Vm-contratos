@@ -1,10 +1,30 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
+    {
+      "id": "YPF-122542",
+      "titulo": "Ingeniero Integridad Pozos",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "3 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Ingeniero Integridad Pozos en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-INTEGRIDAD-POZOS-NEUQ-8300/1455492300/"
+    },
+    {
+      "id": "YPF-122510",
+      "titulo": "Ingeniero Ejecucion Terminacion Y Wo",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "3 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Ingeniero Ejecucion Terminacion Y Wo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-EJECUCION-TERMINACION-Y-WO-NEUQ-8300/1455663900/"
+    },
     {
       "id": "YPF-122593",
       "titulo": "Ingeniero Planificacion Estimacion Y Control",
@@ -14,16 +34,6 @@
       "publicado": "2 dic 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455282000/"
-    },
-    {
-      "id": "YPF-122504",
-      "titulo": "Ingeniero Planificacion Estimacion Y Control",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "2 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455236600/"
     },
     {
       "id": "YPF-122501",
@@ -36,6 +46,16 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-WELL-TEST-Y-DESARENADO-NEUQ-8300/1455094100/"
     },
     {
+      "id": "YPF-122504",
+      "titulo": "Ingeniero Planificacion Estimacion Y Control",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "2 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455236600/"
+    },
+    {
       "id": "YPF-122294",
       "titulo": "Ingeniero Mantenimiento",
       "empresa": "YPF",
@@ -44,16 +64,6 @@
       "publicado": "30 nov 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Mantenimiento en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-MANTENIMIENTO-NEUQ-8318/1454296100/"
-    },
-    {
-      "id": "YPF-121619",
-      "titulo": "Supervisor De Arena",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Áreas corporativas",
-      "publicado": "27 nov 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor De Arena en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-DE-ARENA-NEUQ-8305/1444298400/"
     },
     {
       "id": "YPF-122304",
@@ -84,16 +94,6 @@
       "publicado": "26 nov 2026",
       "descripcion": "Vacante oficial de YPF para Company Representative Workover en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-COMPANY-REPRESENTATIVE-WORKOVER-NEUQ-8305/1444733700/"
-    },
-    {
-      "id": "YPF-122166",
-      "titulo": "Company Representative Perforacion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "26 nov 2026",
-      "descripcion": "Vacante oficial de YPF para Company Representative Perforacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-COMPANY-REPRESENTATIVE-PERFORACION-NEUQ-8300/1454009400/"
     },
     {
       "id": "YPF-122404",
@@ -134,6 +134,16 @@
       "publicado": "11 nov 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Estimulacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-ESTIMULACION-NEUQ-8300/1449919000/"
+    },
+    {
+      "id": "YPF-121872",
+      "titulo": "Programador Pywo",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "11 nov 2026",
+      "descripcion": "Vacante oficial de YPF para Programador Pywo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-PyWO-NEUQ-8305/1449794300/"
     },
     {
       "id": "YPF-121992",
