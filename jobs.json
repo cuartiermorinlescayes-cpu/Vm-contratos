@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
@@ -26,16 +26,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455282000/"
     },
     {
-      "id": "YPF-122501",
-      "titulo": "Supervisor Well Test Y Desarenado",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "2 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Well Test Y Desarenado en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-WELL-TEST-Y-DESARENADO-NEUQ-8300/1455094100/"
-    },
-    {
       "id": "YPF-122504",
       "titulo": "Ingeniero Planificacion Estimacion Y Control",
       "empresa": "YPF",
@@ -44,6 +34,16 @@
       "publicado": "2 dic 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455236600/"
+    },
+    {
+      "id": "YPF-122501",
+      "titulo": "Supervisor Well Test Y Desarenado",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "2 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Supervisor Well Test Y Desarenado en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-WELL-TEST-Y-DESARENADO-NEUQ-8300/1455094100/"
     },
     {
       "id": "YPF-122294",

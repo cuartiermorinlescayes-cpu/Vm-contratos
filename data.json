@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:32:39+00:00",
+  "updated": "2026-12-06T07:38:49+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -35,18 +35,6 @@
       "publicado": "2026-11-03",
       "descripcion": "La Gerencia General solicita la adquisición de dos (2) servidores para renovación del clúster de virtualización, necesarios para el funcionamiento cotidiano de la operatoria administrativa, comercial y técnica del organismo.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/11/03/licitacion-publica-n-37-2026-adquisicion-de-dos-2-servidores-para-renovacion-del-cluster-de-virtualizacion/"
-    },
-    {
-      "id": "ADENEU-concurso-de-precios-n-004-2026",
-      "organismo": "Cadena de Valor Neuquina / ADENEU",
-      "titulo": "Concurso de Precios N° 004/2026",
-      "rubro": "Tecnología",
-      "zona": "Neuquén / Vaca Muerta",
-      "estado": "Consultar fuente",
-      "apertura": "2026-12-14T10:00:00-03:00",
-      "publicado": null,
-      "descripcion": "Oportunidad de vinculación, compra o convocatoria empresarial. Revisar requisitos y vigencia en la publicación oficial.",
-      "fuente": "https://adeneu.com.ar/concurso-de-precios-n-004-2026/"
     },
     {
       "id": "EPEN-40-2026",
@@ -107,18 +95,6 @@
       "publicado": null,
       "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
       "fuente": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Objetivos-2026-procedimiento-presentacion-de-ofertas-CPR-LPR-y-LPU-19-10-26.pdf"
-    },
-    {
-      "id": "EPEN-objetivos-2026-procedimiento-presentacion-de-ofertas-lpu-doble-sobre-2",
-      "organismo": "EPEN",
-      "titulo": "Procedimiento Presentación de ofertas LPU Doble Sobre",
-      "rubro": "Otros",
-      "zona": "Neuquén",
-      "estado": "Consultar fuente",
-      "apertura": null,
-      "publicado": null,
-      "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
-      "fuente": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Objetivos-2026-procedimiento-presentacion-de-ofertas-LPU-doble-sobre-28-10-26.pdf"
     },
     {
       "id": "EPEN-procecimiento-concurso-de-precios-licitaciones-privadas-y-publicas-mp4",
