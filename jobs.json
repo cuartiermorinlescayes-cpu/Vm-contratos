@@ -6,6 +6,46 @@
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
     {
+      "id": "YPF-122085",
+      "titulo": "Ingeniero Estimulacion",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "10 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Ingeniero Estimulacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-ESTIMULACION-NEUQ-8300/1449919000/"
+    },
+    {
+      "id": "YPF-121872",
+      "titulo": "Programador Pywo",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "10 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Programador Pywo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-PyWO-NEUQ-8305/1449794300/"
+    },
+    {
+      "id": "YPF-122751",
+      "titulo": "Gestor Tiendas",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "10 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Gestor Tiendas en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-TIENDAS-NEUQ-8300/1457573400/"
+    },
+    {
+      "id": "YPF-122422",
+      "titulo": "Gestor Logística Real Time",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "10 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Gestor Logística Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-LOGISTICA-REAL-TIME-NEUQ-8300/1457679900/"
+    },
+    {
       "id": "YPF-122306",
       "titulo": "Analista Servidumbres",
       "empresa": "YPF",
@@ -64,26 +104,6 @@
       "publicado": "20 nov 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Terminacion Y Wo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-TERMINACION-Y-WO-NEUQ-8300/1452569500/"
-    },
-    {
-      "id": "YPF-121872",
-      "titulo": "Programador Pywo",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "11 nov 2026",
-      "descripcion": "Vacante oficial de YPF para Programador Pywo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-PyWO-NEUQ-8305/1449794300/"
-    },
-    {
-      "id": "YPF-122085",
-      "titulo": "Ingeniero Estimulacion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "11 nov 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Estimulacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-ESTIMULACION-NEUQ-8300/1449919000/"
     }
   ]
 }

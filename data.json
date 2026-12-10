@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:06:28+00:00",
+  "updated": "2026-12-10T22:49:30+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -13,28 +13,16 @@
   "source_count": 6,
   "opportunities": [
     {
-      "id": "EPEN-36-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N° 36/2026 SEGUNDO LLAMADO – «ADQUISICIÓN DE TRANSFORMADORES DE MEDICIÓN DE 132 KV»",
-      "rubro": "Energía",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2026-12-10T10:00:00-03:00",
-      "publicado": "2026-11-26",
-      "descripcion": "La Gerencia de Transporte solicita la adquisición de transformadores de corriente y de tensión de 132 kV, destinados a diez campos de Estaciones Transformadoras.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/11/26/licitacion-publica-n-36-2026-segundo-llamado-adquisicion-de-transformadores-de-medicion-de-132-kv/"
-    },
-    {
-      "id": "EPEN-37-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N° 37/2026 – ADQUISICIÓN DE DOS (2) SERVIDORES PARA RENOVACIÓN DEL CLÚSTER DE VIRTUALIZACIÓN",
-      "rubro": "Otros",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2026-12-10T11:00:00-03:00",
-      "publicado": "2026-11-03",
-      "descripcion": "La Gerencia General solicita la adquisición de dos (2) servidores para renovación del clúster de virtualización, necesarios para el funcionamiento cotidiano de la operatoria administrativa, comercial y técnica del organismo.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/11/03/licitacion-publica-n-37-2026-adquisicion-de-dos-2-servidores-para-renovacion-del-cluster-de-virtualizacion/"
+      "id": "ADENEU-concurso-de-precios-n-004-2026",
+      "organismo": "Cadena de Valor Neuquina / ADENEU",
+      "titulo": "Concurso de Precios N° 004/2026",
+      "rubro": "Tecnología",
+      "zona": "Neuquén / Vaca Muerta",
+      "estado": "Consultar fuente",
+      "apertura": "2026-12-14T10:00:00-03:00",
+      "publicado": null,
+      "descripcion": "Oportunidad de vinculación, compra o convocatoria empresarial. Revisar requisitos y vigencia en la publicación oficial.",
+      "fuente": "https://adeneu.com.ar/concurso-de-precios-n-004-2026/"
     },
     {
       "id": "EPEN-40-2026",
@@ -83,6 +71,18 @@
       "publicado": "2026-12-04",
       "descripcion": "La Gerencia de Transporte solicita la adquisición de dos (2) tableros de celdas montadas en Shelter, en el marco de la ejecución de la obra: “ET. CENTENARIO OESTE 132/33/13,2 Kv – LAT 132 Kv ET CENTENARIO OESTE – ET CENTENARIO”.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/04/licitacion-publica-n-42-2026-adquisicion-de-2-tableros-de-celdas-montadas-en-shelter-proyecto-e-t-centenario/"
+    },
+    {
+      "id": "EPEN-43-2026",
+      "organismo": "EPEN",
+      "titulo": "LICITACIÓN PÚBLICA N.º 43/2026-ADQUISICIÓN DE BATERIAS PB-AC- UNIDAD ENERGÍAS RENOVABLES",
+      "rubro": "Obras",
+      "zona": "Neuquén",
+      "estado": "Abierta",
+      "apertura": "2026-12-29T11:00:00-03:00",
+      "publicado": "2026-12-10",
+      "descripcion": "La Unidad de Energías Renovables solicita la adquisición de baterías, destinadas al mantenimiento de los sistemas fotovoltaicos correspondientes a usuarios de viviendas rurales y puestos sanitarios.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/10/licitacion-publica-n-o-43-2026-adquisicion-de-baterias-pb-ac-unidad-energias-renovables/"
     },
     {
       "id": "EPEN-objetivos-2026-procedimiento-presentacion-de-ofertas-cpr-lpr-y-lpu-19-",
