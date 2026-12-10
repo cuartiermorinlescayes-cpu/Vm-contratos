@@ -1,10 +1,30 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
+    {
+      "id": "YPF-122306",
+      "titulo": "Analista Servidumbres",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Áreas corporativas",
+      "publicado": "9 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Analista Servidumbres en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-ANALISTA-SERVIDUMBRES-NEUQ-8300/1457091400/"
+    },
+    {
+      "id": "YPF-122735",
+      "titulo": "Gestor Energia Real Time",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "9 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Gestor Energia Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-ENERGIA-REAL-TIME-NEUQ-8300/1457350400/"
+    },
     {
       "id": "YPF-122542",
       "titulo": "Ingeniero Integridad Pozos",
@@ -34,16 +54,6 @@
       "publicado": "2 dic 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455236600/"
-    },
-    {
-      "id": "YPF-122501",
-      "titulo": "Supervisor Well Test Y Desarenado",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "2 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Well Test Y Desarenado en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-WELL-TEST-Y-DESARENADO-NEUQ-8300/1455094100/"
     },
     {
       "id": "YPF-122404",
