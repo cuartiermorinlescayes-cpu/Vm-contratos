@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:49:30+00:00",
+  "updated": "2026-12-11T15:11:06+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -83,6 +83,18 @@
       "publicado": "2026-12-10",
       "descripcion": "La Unidad de Energías Renovables solicita la adquisición de baterías, destinadas al mantenimiento de los sistemas fotovoltaicos correspondientes a usuarios de viviendas rurales y puestos sanitarios.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/10/licitacion-publica-n-o-43-2026-adquisicion-de-baterias-pb-ac-unidad-energias-renovables/"
+    },
+    {
+      "id": "EPEN-45-2026",
+      "organismo": "EPEN",
+      "titulo": "LICITACIÓN PÚBLICA N.º 45/2026- REPARACIÓN DE TRANSFORMADOR DE POTENCIA 15/15/15 MVA- E.T. P.P. BANDERITA",
+      "rubro": "Obras",
+      "zona": "Neuquén",
+      "estado": "Abierta",
+      "apertura": "2027-01-05T10:00:00-03:00",
+      "publicado": "2026-12-11",
+      "descripcion": "El Área Ingeniería de Mantenimiento solicita la reparación integral del Transformador de Potencia de 15/15/15 MVA ubicado en la Estación Transformadora Playa Planicie Banderita.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/11/licitacion-publica-n-o-45-2026-reparacion-de-transformador-de-potencia-15-15-15-mva-e-t-p-p-banderita/"
     },
     {
       "id": "EPEN-objetivos-2026-procedimiento-presentacion-de-ofertas-cpr-lpr-y-lpu-19-",
