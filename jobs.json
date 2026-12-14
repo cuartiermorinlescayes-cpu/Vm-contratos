@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
+    {
+      "id": "YPF-122776",
+      "titulo": "Ingeniero Servicios Al Pozo",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "14 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Ingeniero Servicios Al Pozo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-SERVICIOS-AL-POZO-NEUQ-8300/1458255700/"
+    },
     {
       "id": "YPF-122738",
       "titulo": "Supervisor Pulling",
@@ -84,16 +94,6 @@
       "publicado": "2 dic 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455282000/"
-    },
-    {
-      "id": "YPF-122504",
-      "titulo": "Ingeniero Planificacion Estimacion Y Control",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "2 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455236600/"
     },
     {
       "id": "YPF-122404",
