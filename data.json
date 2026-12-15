@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:11:31+00:00",
+  "updated": "2026-12-15T13:59:01+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -12,18 +12,6 @@
   },
   "source_count": 6,
   "opportunities": [
-    {
-      "id": "ADENEU-concurso-de-precios-n-004-2026",
-      "organismo": "Cadena de Valor Neuquina / ADENEU",
-      "titulo": "Concurso de Precios N° 004/2026",
-      "rubro": "Tecnología",
-      "zona": "Neuquén / Vaca Muerta",
-      "estado": "Consultar fuente",
-      "apertura": "2026-12-14T10:00:00-03:00",
-      "publicado": null,
-      "descripcion": "Oportunidad de vinculación, compra o convocatoria empresarial. Revisar requisitos y vigencia en la publicación oficial.",
-      "fuente": "https://adeneu.com.ar/concurso-de-precios-n-004-2026/"
-    },
     {
       "id": "EPEN-40-2026",
       "organismo": "EPEN",
@@ -95,6 +83,18 @@
       "publicado": "2026-12-11",
       "descripcion": "El Área Ingeniería de Mantenimiento solicita la reparación integral del Transformador de Potencia de 15/15/15 MVA ubicado en la Estación Transformadora Playa Planicie Banderita.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/11/licitacion-publica-n-o-45-2026-reparacion-de-transformador-de-potencia-15-15-15-mva-e-t-p-p-banderita/"
+    },
+    {
+      "id": "EPEN-licitacion-publica-internacional-n-01-2026-obra-interconexion-electric",
+      "organismo": "EPEN",
+      "titulo": "Licitación Pública Internacional N° 01/2026 – Obra: “Interconexión Eléctrica Anillo Norte” AD REFERENDUM DEL CONTRATO DE PRÉSTAMO ENTRE LA PROVINCIA DEL NEUQUEN Y EL BANCO DE DESARROLLO DE AMÉRICA LATINA Y EL CARIBE (CAF)",
+      "rubro": "Obras",
+      "zona": "Neuquén",
+      "estado": "Consultar fuente",
+      "apertura": null,
+      "publicado": "2026-12-14",
+      "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/14/licitacion-publica-internacional-n-01-2026-obra-interconexion-electrica-anillo-norte-ad-referendum-del-contrato-de-prestamo-entre-la-provincia-del-neuquen-y-el-banco-2/"
     },
     {
       "id": "EPEN-objetivos-2026-procedimiento-presentacion-de-ofertas-cpr-lpr-y-lpu-19-",
