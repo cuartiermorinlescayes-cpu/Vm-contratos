@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:59:01+00:00",
+  "updated": "2026-12-16T08:37:15+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -25,18 +25,6 @@
       "fuente": "https://www.epen.gov.ar/index.php/2026/11/19/licitacion-publica-n-40-2026-adquisicion-de-5-interruptores-en-132kv-et-centenario-oeste/"
     },
     {
-      "id": "EPEN-41-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N° 41/2026 ADQUISICIÓN DE RECONECTADORES AUTOMÁTICOS DE 15KV Y 33KV – ÁREA OBRAS Y MANTENIMIENTO",
-      "rubro": "Obras",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2026-12-22T10:00:00-03:00",
-      "publicado": "2026-11-17",
-      "descripcion": "La Gerencia de Distribución solicita la adquisición de reconectadores automáticos de 15kv y 33kv, destinados a las cuatro regionales.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/11/17/licitacion-publica-n-41-2026-adquisicion-de-reconectadores-automaticos-de-15kv-y-33kv-area-obras-y-mantenimiento/"
-    },
-    {
       "id": "EPEN-44-2026",
       "organismo": "EPEN",
       "titulo": "LICITACIÓN PÚBLICA N.º 44/2026- «CONTRATACIÓN SERVICIO DE PODA PARA LAS 4 UNIDADES DE SERVICIOS REGIONALES- AÑO 2027»",
@@ -49,13 +37,37 @@
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/04/licitacion-publica-n-o-44-2026-contratacion-servicio-de-poda-para-las-4-unidades-de-servicios-regionales-ano-2027/"
     },
     {
+      "id": "EPEN-45-2026",
+      "organismo": "EPEN",
+      "titulo": "LICITACIÓN PÚBLICA N.º 45/2026- REPARACIÓN DE TRANSFORMADOR DE POTENCIA 15/15/15 MVA- E.T. P.P. BANDERITA",
+      "rubro": "Obras",
+      "zona": "Neuquén",
+      "estado": "Abierta",
+      "apertura": "2027-01-05T10:00:00-03:00",
+      "publicado": "2026-12-11",
+      "descripcion": "El Área Ingeniería de Mantenimiento solicita la reparación integral del Transformador de Potencia de 15/15/15 MVA ubicado en la Estación Transformadora Playa Planicie Banderita.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/11/licitacion-publica-n-o-45-2026-reparacion-de-transformador-de-potencia-15-15-15-mva-e-t-p-p-banderita/"
+    },
+    {
+      "id": "EPEN-46-2026",
+      "organismo": "EPEN",
+      "titulo": "LICITACIÓN PÚBLICA N.° 46/2026- «ADQUISICIÓN DE ELEMENTOS DE PROTECCIÓN PERSONAL 2026-2027»",
+      "rubro": "Servicios generales",
+      "zona": "Neuquén",
+      "estado": "Abierta",
+      "apertura": "2027-01-05T11:00:00-03:00",
+      "publicado": "2026-12-15",
+      "descripcion": "La Unidad Higiene y Seguridad Ocupacional solicita la adquisición general de elementos de protección personal.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/15/licitacion-publica-n-46-2026-adquisicion-de-elementos-de-proteccion-personal-2026-2027/"
+    },
+    {
       "id": "EPEN-42-2026",
       "organismo": "EPEN",
       "titulo": "LICITACIÓN PÚBLICA N° 42/2026 ADQUISICIÓN DE 2 TABLEROS DE CELDAS MONTADAS EN SHELTER – PROYECTO E.T. CENTENARIO",
       "rubro": "Obras",
       "zona": "Neuquén",
       "estado": "Abierta",
-      "apertura": "2026-12-29T10:00:00-03:00",
+      "apertura": "2027-01-05T12:00:00-03:00",
       "publicado": "2026-12-04",
       "descripcion": "La Gerencia de Transporte solicita la adquisición de dos (2) tableros de celdas montadas en Shelter, en el marco de la ejecución de la obra: “ET. CENTENARIO OESTE 132/33/13,2 Kv – LAT 132 Kv ET CENTENARIO OESTE – ET CENTENARIO”.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/04/licitacion-publica-n-42-2026-adquisicion-de-2-tableros-de-celdas-montadas-en-shelter-proyecto-e-t-centenario/"
@@ -67,22 +79,10 @@
       "rubro": "Obras",
       "zona": "Neuquén",
       "estado": "Abierta",
-      "apertura": "2026-12-29T11:00:00-03:00",
+      "apertura": "2027-01-07T10:00:00-03:00",
       "publicado": "2026-12-10",
       "descripcion": "La Unidad de Energías Renovables solicita la adquisición de baterías, destinadas al mantenimiento de los sistemas fotovoltaicos correspondientes a usuarios de viviendas rurales y puestos sanitarios.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/10/licitacion-publica-n-o-43-2026-adquisicion-de-baterias-pb-ac-unidad-energias-renovables/"
-    },
-    {
-      "id": "EPEN-45-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N.º 45/2026- REPARACIÓN DE TRANSFORMADOR DE POTENCIA 15/15/15 MVA- E.T. P.P. BANDERITA",
-      "rubro": "Obras",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2027-01-05T10:00:00-03:00",
-      "publicado": "2026-12-11",
-      "descripcion": "El Área Ingeniería de Mantenimiento solicita la reparación integral del Transformador de Potencia de 15/15/15 MVA ubicado en la Estación Transformadora Playa Planicie Banderita.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/11/licitacion-publica-n-o-45-2026-reparacion-de-transformador-de-potencia-15-15-15-mva-e-t-p-p-banderita/"
     },
     {
       "id": "EPEN-licitacion-publica-internacional-n-01-2026-obra-interconexion-electric",

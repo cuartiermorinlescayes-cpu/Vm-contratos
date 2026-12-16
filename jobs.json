@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
@@ -26,14 +26,14 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-COMPRESION-NEUQ-8305/1458709100/"
     },
     {
-      "id": "YPF-122776",
-      "titulo": "Ingeniero Servicios Al Pozo",
+      "id": "YPF-122734",
+      "titulo": "Técnico Seguimiento De Contratos",
       "empresa": "YPF",
       "ubicacion": "Neuquén",
       "categoria": "Negocios",
-      "publicado": "14 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Servicios Al Pozo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-SERVICIOS-AL-POZO-NEUQ-8300/1458255700/"
+      "publicado": "15 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Técnico Seguimiento De Contratos en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-TECNICO-SEGUIMIENTO-DE-CONTRATOS-NEUQ-8300/1458773100/"
     },
     {
       "id": "YPF-122515",
@@ -46,6 +46,16 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1458292900/"
     },
     {
+      "id": "YPF-122776",
+      "titulo": "Ingeniero Servicios Al Pozo",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "14 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Ingeniero Servicios Al Pozo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-SERVICIOS-AL-POZO-NEUQ-8300/1458255700/"
+    },
+    {
       "id": "YPF-122738",
       "titulo": "Supervisor Pulling",
       "empresa": "YPF",
@@ -56,16 +66,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PULLING-NEUQ-8305/1458014000/"
     },
     {
-      "id": "YPF-122751",
-      "titulo": "Gestor Tiendas",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "10 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Gestor Tiendas en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-TIENDAS-NEUQ-8300/1457573400/"
-    },
-    {
       "id": "YPF-122422",
       "titulo": "Gestor Logística Real Time",
       "empresa": "YPF",
@@ -74,6 +74,16 @@
       "publicado": "10 dic 2026",
       "descripcion": "Vacante oficial de YPF para Gestor Logística Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-LOGISTICA-REAL-TIME-NEUQ-8300/1457679900/"
+    },
+    {
+      "id": "YPF-122751",
+      "titulo": "Gestor Tiendas",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "10 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Gestor Tiendas en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-TIENDAS-NEUQ-8300/1457573400/"
     },
     {
       "id": "YPF-122735",
