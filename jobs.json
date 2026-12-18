@@ -1,20 +1,10 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
-    {
-      "id": "YPF-122799",
-      "titulo": "Programador",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "17 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Programador en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1459478400/"
-    },
     {
       "id": "YPF-122864",
       "titulo": "Supervisor Plantas Trat. Crudos/Agua",
@@ -24,6 +14,16 @@
       "publicado": "17 dic 2026",
       "descripcion": "Vacante oficial de YPF para Supervisor Plantas Trat. Crudos/Agua en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PLANTAS-TRAT_-CRUDOSAGUA-NEUQ-8305/1459659500/"
+    },
+    {
+      "id": "YPF-122799",
+      "titulo": "Programador",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "17 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Programador en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1459478400/"
     },
     {
       "id": "YPF-122301",
@@ -86,26 +86,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PULLING-NEUQ-8305/1458014000/"
     },
     {
-      "id": "YPF-122751",
-      "titulo": "Gestor Tiendas",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "10 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Gestor Tiendas en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-TIENDAS-NEUQ-8300/1457573400/"
-    },
-    {
-      "id": "YPF-122422",
-      "titulo": "Gestor Logística Real Time",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "10 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Gestor Logística Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-LOGISTICA-REAL-TIME-NEUQ-8300/1457679900/"
-    },
-    {
       "id": "YPF-122735",
       "titulo": "Gestor Energia Real Time",
       "empresa": "YPF",
@@ -114,16 +94,6 @@
       "publicado": "9 dic 2026",
       "descripcion": "Vacante oficial de YPF para Gestor Energia Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-ENERGIA-REAL-TIME-NEUQ-8300/1457350400/"
-    },
-    {
-      "id": "YPF-122593",
-      "titulo": "Ingeniero Planificacion Estimacion Y Control",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "2 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Estimacion Y Control en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-ESTIMACION-Y-CONTROL-NEUQ-8300/1455282000/"
     },
     {
       "id": "YPF-122404",
