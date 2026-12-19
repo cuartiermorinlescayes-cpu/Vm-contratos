@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
@@ -46,14 +46,14 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PLANTAS-TRAT_-CRUDOSAGUA-NEUQ-8305/1459659500/"
     },
     {
-      "id": "YPF-122301",
-      "titulo": "Gestor Integridad Y Mantenimiento Real Time",
+      "id": "YPF-122785",
+      "titulo": "Supervisor Compresion",
       "empresa": "YPF",
       "ubicacion": "Neuquén",
       "categoria": "Negocios",
       "publicado": "15 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Gestor Integridad Y Mantenimiento Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-INTEGRIDAD-Y-MANTENIMIENTO-REAL-TIME-NEUQ-8300/1451029800/"
+      "descripcion": "Vacante oficial de YPF para Supervisor Compresion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-COMPRESION-NEUQ-8305/1458709100/"
     },
     {
       "id": "YPF-122734",
@@ -66,16 +66,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-TECNICO-SEGUIMIENTO-DE-CONTRATOS-NEUQ-8300/1458773100/"
     },
     {
-      "id": "YPF-122785",
-      "titulo": "Supervisor Compresion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "15 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Compresion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-COMPRESION-NEUQ-8305/1458709100/"
-    },
-    {
       "id": "YPF-122776",
       "titulo": "Ingeniero Servicios Al Pozo",
       "empresa": "YPF",
@@ -84,26 +74,6 @@
       "publicado": "14 dic 2026",
       "descripcion": "Vacante oficial de YPF para Ingeniero Servicios Al Pozo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-SERVICIOS-AL-POZO-NEUQ-8300/1458255700/"
-    },
-    {
-      "id": "YPF-122515",
-      "titulo": "Programador",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "14 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Programador en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1458292900/"
-    },
-    {
-      "id": "YPF-122738",
-      "titulo": "Supervisor Pulling",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "11 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Pulling en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PULLING-NEUQ-8305/1458014000/"
     },
     {
       "id": "YPF-122735",
