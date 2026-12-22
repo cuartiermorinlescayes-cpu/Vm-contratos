@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:05:49+00:00",
+  "updated": "2026-12-22T23:10:13+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -12,18 +12,6 @@
   },
   "source_count": 6,
   "opportunities": [
-    {
-      "id": "EPEN-44-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N.º 44/2026- «CONTRATACIÓN SERVICIO DE PODA PARA LAS 4 UNIDADES DE SERVICIOS REGIONALES- AÑO 2027»",
-      "rubro": "Otros",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2026-12-22T13:00:00-03:00",
-      "publicado": "2026-12-04",
-      "descripcion": "La Gerencia de Distribución solicita la contratación del servicio de poda para las cuatro (4) Unidades de Servicios Regionales, correspondiente al año 2027.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/04/licitacion-publica-n-o-44-2026-contratacion-servicio-de-poda-para-las-4-unidades-de-servicios-regionales-ano-2027/"
-    },
     {
       "id": "EPEN-46-2026",
       "organismo": "EPEN",
@@ -59,6 +47,18 @@
       "publicado": "2026-12-10",
       "descripcion": "La Unidad de Energías Renovables solicita la adquisición de baterías, destinadas al mantenimiento de los sistemas fotovoltaicos correspondientes a usuarios de viviendas rurales y puestos sanitarios.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/10/licitacion-publica-n-o-43-2026-adquisicion-de-baterias-pb-ac-unidad-energias-renovables/"
+    },
+    {
+      "id": "EPEN-36-2026",
+      "organismo": "EPEN",
+      "titulo": "LICITACIÓN PÚBLICA N° 36/2026 TERCER LLAMADO – ADQUISICIÓN DE TRANSFORMADORES DE MEDICIÓN DE 132 KV",
+      "rubro": "Energía",
+      "zona": "Neuquén",
+      "estado": "Abierta",
+      "apertura": "2027-01-12T10:00:00-03:00",
+      "publicado": "2026-12-22",
+      "descripcion": "La Gerencia de Transporte solicita la adquisición de transformadores de corriente y de tensión de 132 kV, destinados a diez campos de Estaciones Transformadoras.",
+      "fuente": "https://www.epen.gov.ar/index.php/2026/12/22/licitacion-publica-n-36-2026-tercer-llamado-adquisicion-de-transformadores-de-medicion-de-132-kv/"
     },
     {
       "id": "EPEN-45-2026",
