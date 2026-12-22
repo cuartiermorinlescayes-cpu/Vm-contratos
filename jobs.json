@@ -6,6 +6,16 @@
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
     {
+      "id": "YPF-122483",
+      "titulo": "Operador Mantenimiento",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Áreas corporativas",
+      "publicado": "22 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Operador Mantenimiento en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-OPERADOR-MANTENIMIENTO-NEUQ-8305/1460612500/"
+    },
+    {
       "id": "YPF-122861",
       "titulo": "Técnico Seguridad",
       "empresa": "YPF",
@@ -76,16 +86,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1459478400/"
     },
     {
-      "id": "YPF-122785",
-      "titulo": "Supervisor Compresion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "15 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Compresion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-COMPRESION-NEUQ-8305/1458709100/"
-    },
-    {
       "id": "YPF-122734",
       "titulo": "Técnico Seguimiento De Contratos",
       "empresa": "YPF",
@@ -94,26 +94,6 @@
       "publicado": "15 dic 2026",
       "descripcion": "Vacante oficial de YPF para Técnico Seguimiento De Contratos en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-TECNICO-SEGUIMIENTO-DE-CONTRATOS-NEUQ-8300/1458773100/"
-    },
-    {
-      "id": "YPF-122776",
-      "titulo": "Ingeniero Servicios Al Pozo",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "14 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Servicios Al Pozo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-SERVICIOS-AL-POZO-NEUQ-8300/1458255700/"
-    },
-    {
-      "id": "YPF-122735",
-      "titulo": "Gestor Energia Real Time",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "9 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Gestor Energia Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-ENERGIA-REAL-TIME-NEUQ-8300/1457350400/"
     },
     {
       "id": "YPF-122593",
