@@ -1,10 +1,30 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
   "source_url": "https://oportunidades.ypf.com/search/",
   "jobs": [
+    {
+      "id": "YPF-122861",
+      "titulo": "Técnico Seguridad",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Áreas corporativas",
+      "publicado": "21 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Técnico Seguridad en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-TECNICO-SEGURIDAD-NEUQ-8319/1460420800/"
+    },
+    {
+      "id": "YPF-123035",
+      "titulo": "Supervisor Plantas Trat. Crudos/Agua",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "21 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Supervisor Plantas Trat. Crudos/Agua en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PLANTAS-TRAT_-CRUDOSAGUA-NEUQ-8319/1460415900/"
+    },
     {
       "id": "YPF-122404",
       "titulo": "Ingeniero Planificacion Terminacion Y Wo",
