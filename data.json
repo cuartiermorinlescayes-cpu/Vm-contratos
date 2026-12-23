@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:53:37+00:00",
+  "updated": "2026-12-23T22:59:25+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -47,6 +47,18 @@
       "publicado": "2026-12-10",
       "descripcion": "La Unidad de Energías Renovables solicita la adquisición de baterías, destinadas al mantenimiento de los sistemas fotovoltaicos correspondientes a usuarios de viviendas rurales y puestos sanitarios.",
       "fuente": "https://www.epen.gov.ar/index.php/2026/12/10/licitacion-publica-n-o-43-2026-adquisicion-de-baterias-pb-ac-unidad-energias-renovables/"
+    },
+    {
+      "id": "ADENEU-concurso-de-precios-n-004-2026-2",
+      "organismo": "Cadena de Valor Neuquina / ADENEU",
+      "titulo": "Concurso de Precios N° 004/2026",
+      "rubro": "Vinculación comercial",
+      "zona": "Neuquén / Vaca Muerta",
+      "estado": "Convocatoria",
+      "apertura": "2027-01-11T10:00:00-03:00",
+      "publicado": null,
+      "descripcion": "Oportunidad de vinculación, compra o convocatoria empresarial. Revisar requisitos y vigencia en la publicación oficial.",
+      "fuente": "https://adeneu.com.ar/concurso-de-precios-n-004-2026-2/"
     },
     {
       "id": "EPEN-36-2026",
