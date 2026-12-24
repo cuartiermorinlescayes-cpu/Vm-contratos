@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
@@ -16,16 +16,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PRODUCCION-NEUQ-8305/1460937400/"
     },
     {
-      "id": "YPF-122188",
-      "titulo": "Company Representative Perforacion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "22 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Company Representative Perforacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-COMPANY-REPRESENTATIVE-PERFORACION-NEUQ-8300/1460778800/"
-    },
-    {
       "id": "YPF-122483",
       "titulo": "Operador Mantenimiento",
       "empresa": "YPF",
@@ -34,6 +24,16 @@
       "publicado": "22 dic 2026",
       "descripcion": "Vacante oficial de YPF para Operador Mantenimiento en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-OPERADOR-MANTENIMIENTO-NEUQ-8305/1460612500/"
+    },
+    {
+      "id": "YPF-122188",
+      "titulo": "Company Representative Perforacion",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "22 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Company Representative Perforacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-COMPANY-REPRESENTATIVE-PERFORACION-NEUQ-8300/1460778800/"
     },
     {
       "id": "YPF-122861",
@@ -66,16 +66,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-TERMINACION-Y-WO-NEUQ-8300/1452569500/"
     },
     {
-      "id": "YPF-122359",
-      "titulo": "Gestor Pulling Real Time",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "18 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Gestor Pulling Real Time en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-GESTOR-PULLING-REAL-TIME-NEUQ-8300/1452198900/"
-    },
-    {
       "id": "YPF-123034",
       "titulo": "Coordinador Ejecucion Proyectos",
       "empresa": "YPF",
@@ -86,16 +76,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-COORDINADOR-EJECUCION-PROYECTOS-NEUQ-8300/1459866000/"
     },
     {
-      "id": "YPF-122799",
-      "titulo": "Programador",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "17 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Programador en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1459478400/"
-    },
-    {
       "id": "YPF-122864",
       "titulo": "Supervisor Plantas Trat. Crudos/Agua",
       "empresa": "YPF",
@@ -104,6 +84,16 @@
       "publicado": "17 dic 2026",
       "descripcion": "Vacante oficial de YPF para Supervisor Plantas Trat. Crudos/Agua en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PLANTAS-TRAT_-CRUDOSAGUA-NEUQ-8305/1459659500/"
+    },
+    {
+      "id": "YPF-122799",
+      "titulo": "Programador",
+      "empresa": "YPF",
+      "ubicacion": "Neuquén",
+      "categoria": "Negocios",
+      "publicado": "17 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Programador en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1459478400/"
     },
     {
       "id": "YPF-122785",
