@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
@@ -74,26 +74,6 @@
       "publicado": "18 dic 2026",
       "descripcion": "Vacante oficial de YPF para Coordinador Ejecucion Proyectos en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-COORDINADOR-EJECUCION-PROYECTOS-NEUQ-8300/1459866000/"
-    },
-    {
-      "id": "YPF-122864",
-      "titulo": "Supervisor Plantas Trat. Crudos/Agua",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "17 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Plantas Trat. Crudos/Agua en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PLANTAS-TRAT_-CRUDOSAGUA-NEUQ-8305/1459659500/"
-    },
-    {
-      "id": "YPF-122799",
-      "titulo": "Programador",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "17 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Programador en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-PROGRAMADOR-NEUQ-8300/1459478400/"
     },
     {
       "id": "YPF-122785",
