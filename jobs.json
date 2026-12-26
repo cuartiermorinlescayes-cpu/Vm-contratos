@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
@@ -16,16 +16,6 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PRODUCCION-NEUQ-8305/1460937400/"
     },
     {
-      "id": "YPF-122188",
-      "titulo": "Company Representative Perforacion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "22 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Company Representative Perforacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-COMPANY-REPRESENTATIVE-PERFORACION-NEUQ-8300/1460778800/"
-    },
-    {
       "id": "YPF-122483",
       "titulo": "Operador Mantenimiento",
       "empresa": "YPF",
@@ -36,14 +26,14 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-OPERADOR-MANTENIMIENTO-NEUQ-8305/1460612500/"
     },
     {
-      "id": "YPF-123035",
-      "titulo": "Supervisor Plantas Trat. Crudos/Agua",
+      "id": "YPF-122188",
+      "titulo": "Company Representative Perforacion",
       "empresa": "YPF",
       "ubicacion": "Neuquén",
       "categoria": "Negocios",
-      "publicado": "21 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Plantas Trat. Crudos/Agua en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PLANTAS-TRAT_-CRUDOSAGUA-NEUQ-8319/1460415900/"
+      "publicado": "22 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Company Representative Perforacion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-COMPANY-REPRESENTATIVE-PERFORACION-NEUQ-8300/1460778800/"
     },
     {
       "id": "YPF-122861",
@@ -56,34 +46,14 @@
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-TECNICO-SEGURIDAD-NEUQ-8319/1460420800/"
     },
     {
-      "id": "YPF-122404",
-      "titulo": "Ingeniero Planificacion Terminacion Y Wo",
+      "id": "YPF-123035",
+      "titulo": "Supervisor Plantas Trat. Crudos/Agua",
       "empresa": "YPF",
       "ubicacion": "Neuquén",
       "categoria": "Negocios",
-      "publicado": "19 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Ingeniero Planificacion Terminacion Y Wo en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-INGENIERO-PLANIFICACION-TERMINACION-Y-WO-NEUQ-8300/1452569500/"
-    },
-    {
-      "id": "YPF-123034",
-      "titulo": "Coordinador Ejecucion Proyectos",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "18 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Coordinador Ejecucion Proyectos en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-COORDINADOR-EJECUCION-PROYECTOS-NEUQ-8300/1459866000/"
-    },
-    {
-      "id": "YPF-122785",
-      "titulo": "Supervisor Compresion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "15 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Compresion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-COMPRESION-NEUQ-8305/1458709100/"
+      "publicado": "21 dic 2026",
+      "descripcion": "Vacante oficial de YPF para Supervisor Plantas Trat. Crudos/Agua en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
+      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PLANTAS-TRAT_-CRUDOSAGUA-NEUQ-8319/1460415900/"
     },
     {
       "id": "YPF-122593",
