@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "source": "Portal oficial de empleos de YPF",
@@ -14,26 +14,6 @@
       "publicado": "28 dic 2026",
       "descripcion": "Vacante oficial de YPF para Coordinador Ejecucion Proyectos en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
       "fuente": "https://oportunidades.ypf.com/job/Neuquen-COORDINADOR-EJECUCION-PROYECTOS-NEUQ-8300/1461410900/"
-    },
-    {
-      "id": "YPF-122752",
-      "titulo": "Supervisor Produccion",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Negocios",
-      "publicado": "23 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Supervisor Produccion en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-SUPERVISOR-PRODUCCION-NEUQ-8305/1460937400/"
-    },
-    {
-      "id": "YPF-122483",
-      "titulo": "Operador Mantenimiento",
-      "empresa": "YPF",
-      "ubicacion": "Neuquén",
-      "categoria": "Áreas corporativas",
-      "publicado": "22 dic 2026",
-      "descripcion": "Vacante oficial de YPF para Operador Mantenimiento en Neuquén. Consultá los requisitos, tareas y vigencia en la publicación oficial.",
-      "fuente": "https://oportunidades.ypf.com/job/Neuquen-OPERADOR-MANTENIMIENTO-NEUQ-8305/1460612500/"
     },
     {
       "id": "YPF-122188",
