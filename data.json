@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:53:43+00:00",
+  "updated": "2027-01-01T06:58:27+00:00",
   "automatic_update": true,
   "update_frequency_hours": 6,
   "sources": {
@@ -13,42 +13,6 @@
   "source_count": 6,
   "opportunities": [
     {
-      "id": "EPEN-46-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N.° 46/2026- «ADQUISICIÓN DE ELEMENTOS DE PROTECCIÓN PERSONAL 2026-2027»",
-      "rubro": "Servicios generales",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2027-01-05T11:00:00-03:00",
-      "publicado": "2026-12-15",
-      "descripcion": "La Unidad Higiene y Seguridad Ocupacional solicita la adquisición general de elementos de protección personal.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/15/licitacion-publica-n-46-2026-adquisicion-de-elementos-de-proteccion-personal-2026-2027/"
-    },
-    {
-      "id": "EPEN-42-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N° 42/2026 ADQUISICIÓN DE 2 TABLEROS DE CELDAS MONTADAS EN SHELTER – PROYECTO E.T. CENTENARIO",
-      "rubro": "Obras",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2027-01-05T12:00:00-03:00",
-      "publicado": "2026-12-04",
-      "descripcion": "La Gerencia de Transporte solicita la adquisición de dos (2) tableros de celdas montadas en Shelter, en el marco de la ejecución de la obra: “ET. CENTENARIO OESTE 132/33/13,2 Kv – LAT 132 Kv ET CENTENARIO OESTE – ET CENTENARIO”.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/04/licitacion-publica-n-42-2026-adquisicion-de-2-tableros-de-celdas-montadas-en-shelter-proyecto-e-t-centenario/"
-    },
-    {
-      "id": "EPEN-43-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N.º 43/2026-ADQUISICIÓN DE BATERIAS PB-AC- UNIDAD ENERGÍAS RENOVABLES",
-      "rubro": "Obras",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2027-01-07T10:00:00-03:00",
-      "publicado": "2026-12-10",
-      "descripcion": "La Unidad de Energías Renovables solicita la adquisición de baterías, destinadas al mantenimiento de los sistemas fotovoltaicos correspondientes a usuarios de viviendas rurales y puestos sanitarios.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/10/licitacion-publica-n-o-43-2026-adquisicion-de-baterias-pb-ac-unidad-energias-renovables/"
-    },
-    {
       "id": "ADENEU-concurso-de-precios-n-004-2026-2",
       "organismo": "Cadena de Valor Neuquina / ADENEU",
       "titulo": "Concurso de Precios N° 004/2026",
@@ -59,103 +23,6 @@
       "publicado": null,
       "descripcion": "Oportunidad de vinculación, compra o convocatoria empresarial. Revisar requisitos y vigencia en la publicación oficial.",
       "fuente": "https://adeneu.com.ar/concurso-de-precios-n-004-2026-2/"
-    },
-    {
-      "id": "EPEN-36-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N° 36/2026 TERCER LLAMADO – ADQUISICIÓN DE TRANSFORMADORES DE MEDICIÓN DE 132 KV",
-      "rubro": "Energía",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2027-01-12T10:00:00-03:00",
-      "publicado": "2026-12-22",
-      "descripcion": "La Gerencia de Transporte solicita la adquisición de transformadores de corriente y de tensión de 132 kV, destinados a diez campos de Estaciones Transformadoras.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/22/licitacion-publica-n-36-2026-tercer-llamado-adquisicion-de-transformadores-de-medicion-de-132-kv/"
-    },
-    {
-      "id": "EPEN-45-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N.º 45/2026 – REPARACIÓN DE TRANSFORMADOR DE POTENCIA 15/15/15 MVA- E.T. P.P. BANDERITA",
-      "rubro": "Obras",
-      "zona": "Neuquén",
-      "estado": "Abierta",
-      "apertura": "2027-01-26T10:00:00-03:00",
-      "publicado": "2026-12-11",
-      "descripcion": "El Área Ingeniería de Mantenimiento solicita la reparación integral del Transformador de Potencia de 15/15/15 MVA ubicado en la Estación Transformadora Playa Planicie Banderita.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/11/licitacion-publica-n-o-45-2026-reparacion-de-transformador-de-potencia-15-15-15-mva-e-t-p-p-banderita/"
-    },
-    {
-      "id": "EPEN-41-2026",
-      "organismo": "EPEN",
-      "titulo": "LICITACIÓN PÚBLICA N° 41/2026 ADQUISICIÓN DE RECONECTADORES AUTOMÁTICOS DE 15KV Y 33KV – ÁREA OBRAS Y MANTENIMIENTO",
-      "rubro": "Obras",
-      "zona": "Neuquén",
-      "estado": "Verificar fecha",
-      "apertura": null,
-      "publicado": "2026-11-17",
-      "descripcion": "La Gerencia de Distribución solicita la adquisición de reconectadores automáticos de 15kv y 33kv, destinados a las cuatro regionales.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/11/17/licitacion-publica-n-41-2026-adquisicion-de-reconectadores-automaticos-de-15kv-y-33kv-area-obras-y-mantenimiento/",
-      "nota": "La fecha de apertura publicada ya pasó o puede haber sido modificada. Verificar la fuente oficial antes de ofertar."
-    },
-    {
-      "id": "EPEN-licitacion-publica-internacional-n-01-2026-obra-interconexion-electric",
-      "organismo": "EPEN",
-      "titulo": "Licitación Pública Internacional N° 01/2026 – Obra: “Interconexión Eléctrica Anillo Norte” AD REFERENDUM DEL CONTRATO DE PRÉSTAMO ENTRE LA PROVINCIA DEL NEUQUEN Y EL BANCO DE DESARROLLO DE AMÉRICA LATINA Y EL CARIBE (CAF)",
-      "rubro": "Obras",
-      "zona": "Neuquén",
-      "estado": "Consultar fuente",
-      "apertura": null,
-      "publicado": "2026-12-14",
-      "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
-      "fuente": "https://www.epen.gov.ar/index.php/2026/12/14/licitacion-publica-internacional-n-01-2026-obra-interconexion-electrica-anillo-norte-ad-referendum-del-contrato-de-prestamo-entre-la-provincia-del-neuquen-y-el-banco-2/"
-    },
-    {
-      "id": "EPEN-objetivos-2026-procedimiento-presentacion-de-ofertas-cpr-lpr-y-lpu-19-",
-      "organismo": "EPEN",
-      "titulo": "Procedimiento Presentación de ofertas Concurso de Precios, Licitaciones Privadas y Públicas",
-      "rubro": "Otros",
-      "zona": "Neuquén",
-      "estado": "Consultar fuente",
-      "apertura": null,
-      "publicado": null,
-      "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
-      "fuente": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Objetivos-2026-procedimiento-presentacion-de-ofertas-CPR-LPR-y-LPU-19-10-26.pdf"
-    },
-    {
-      "id": "EPEN-objetivos-2026-procedimiento-presentacion-de-ofertas-lpu-doble-sobre-2",
-      "organismo": "EPEN",
-      "titulo": "Procedimiento Presentación de ofertas LPU Doble Sobre",
-      "rubro": "Otros",
-      "zona": "Neuquén",
-      "estado": "Consultar fuente",
-      "apertura": null,
-      "publicado": null,
-      "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
-      "fuente": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Objetivos-2026-procedimiento-presentacion-de-ofertas-LPU-doble-sobre-28-10-26.pdf"
-    },
-    {
-      "id": "EPEN-procecimiento-concurso-de-precios-licitaciones-privadas-y-publicas-mp4",
-      "organismo": "EPEN",
-      "titulo": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Procecimiento-Concurso-de-Precios-Licitaciones-Privadas-y-Publicas.mp4",
-      "rubro": "Otros",
-      "zona": "Neuquén",
-      "estado": "Consultar fuente",
-      "apertura": null,
-      "publicado": null,
-      "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
-      "fuente": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Procecimiento-Concurso-de-Precios-Licitaciones-Privadas-y-Publicas.mp4"
-    },
-    {
-      "id": "EPEN-procedimiento-licitacion-publica-doble-sobre-mp4",
-      "organismo": "EPEN",
-      "titulo": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Procedimiento-Licitacion-Publica-doble-sobre.mp4",
-      "rubro": "Otros",
-      "zona": "Neuquén",
-      "estado": "Consultar fuente",
-      "apertura": null,
-      "publicado": null,
-      "descripcion": "Consultar descripción y condiciones en la fuente oficial.",
-      "fuente": "https://www.epen.gov.ar/wp-content/uploads/2026/11/Procedimiento-Licitacion-Publica-doble-sobre.mp4"
     }
   ]
 }
